@@ -1,0 +1,5 @@
+.python-version
+*__pycache__*
+.env
+pyrightconfig.json
+.DS_Store
